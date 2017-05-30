@@ -1,6 +1,6 @@
 Welcome to the 032A wiki!
 
-[홈페이지](https://17-1-skku-oss.github.io/032A/)
+[Our Static Page](https://17-1-skku-oss.github.io/032A/)
 
 
 ***

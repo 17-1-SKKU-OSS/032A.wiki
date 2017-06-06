@@ -13,6 +13,7 @@ Welcome to the 032A wiki!
 
 ***
 nerdcommenter에 대한 간단한 소개
+
 vim script에서 내용의 일부분을 주석처리하는 도구입니다.
 
 ***

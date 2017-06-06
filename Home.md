@@ -1,4 +1,4 @@
-Welcome to the 032A wiki!
+**Welcome to the 032A wiki!**
 
 [Our Static Page](https://17-1-skku-oss.github.io/032A/)
 

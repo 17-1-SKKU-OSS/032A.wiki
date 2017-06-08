@@ -18,7 +18,7 @@ vim script에서 내용의 일부분을 주석처리하는 도구입니다.
 
 ***
 ## 사용방법(In C/C++)
-`int a = 0;` 
+`int a = 0;\n` 
 `int b = 1;` 
 `int c = 2;` 
 기본 명령어인 [count]<leader>cc를 적용 시(count=2,커서 위치 첫 줄) 다음과 같이 변한다.

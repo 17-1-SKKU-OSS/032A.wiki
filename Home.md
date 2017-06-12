@@ -19,7 +19,7 @@ Vim의 plugin 관리자로 유명한 Vundle에 기본 plugin으로 설정되어 
 ***
 ## 사용방법(In C/C++)
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/basic.png?raw=true)  
-기본 명령어인 [count]<leader>cc를 적용 시(count=2,커서 위치 첫 줄) 다음과 같이 변합니다.  
+기본 명령어인 [count]<leader>cc를 적용 시(count=3,커서 위치 첫 줄) 다음과 같이 변합니다.  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cc.png?raw=true)
 
 ***

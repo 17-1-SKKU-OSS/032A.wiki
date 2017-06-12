@@ -4,9 +4,7 @@
 
 ***
 ## Bug Fix
-여기에 기존 issue 사진 추가하면 좋을것 같습니다.
-
-
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/issue.png?raw=true)    
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cs.png?raw=true)  
 C에서 Sexy comment라는 기능을 사용하면 위와 같이 주석처리를 합니다.  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/bug%20basic.png?raw=true)  

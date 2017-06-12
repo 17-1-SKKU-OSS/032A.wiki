@@ -23,9 +23,11 @@ vim script에서 내용의 일부분을 주석처리하는 도구입니다.
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cc.png?raw=true)
 
 ***
-## 선정 사유  
-* Code 길이가 짧은 프로젝트. - 복잡도가 작아 코드파악에 어려움이 없도록
-* 활발한 Issue. - 활동방향이 Issue에 대한 수정이기 때문.
+## 프로젝트 선정 기준  
+* Github을 메인 저장소로 사용 여부
+* Activity Level
+* Programming Level
+* Issue
 
 ***
 ## 팀 활동 방향

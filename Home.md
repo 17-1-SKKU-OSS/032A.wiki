@@ -13,8 +13,8 @@
 
 ***
 ##  nerdcommenter에 대한 간단한 소개
-
-vim script에서 내용의 일부분을 주석처리하는 도구입니다.
+Vim 에디터의 plugin으로 Commend를 입력 시 언어에 맞는 주석을 달아주는 기능을 가지고 있습니다.  
+Vim의 plugin 관리자로 유명한 Vundle에 기본 plugin으로 설정되어 있을 정도로 인지도를 지니고 있습니다.  
 
 ***
 ## 사용방법(In C/C++)
@@ -28,13 +28,3 @@ vim script에서 내용의 일부분을 주석처리하는 도구입니다.
 * Activity Level
 * Programming Level
 * Issue
-
-***
-## 팀 활동 방향
-* 기존 프로젝트의 Issue에 대한 수정.
-* 사용상의 bug를 찾고 그에 대한 bugfix.
-* 사용하면서 기능 추가가 필요한 부분 찾기.
-
-***
-## 팀 활동 내역
-팀 활동내역 페이지로

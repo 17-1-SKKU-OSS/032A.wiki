@@ -18,7 +18,7 @@ vim script에서 내용의 일부분을 주석처리하는 도구입니다.
 
 ***
 ## 사용방법(In C/C++)
-![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/basic.png?raw=true)
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/basic.png?raw=true)  
 기본 명령어인 [count]<leader>cc를 적용 시(count=2,커서 위치 첫 줄) 다음과 같이 변한다.  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cc.png?raw=true)
 

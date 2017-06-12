@@ -7,16 +7,10 @@
 여기에 기존 issue 사진 추가하면 좋을것 같습니다.
 
 <Sexy comment 예시>   
-`/*`  
-`*코드1`  
-`*코드2`  
-`*코드3`  
-`*/ `  
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cs.png?raw=true)  
 C에서 Sexy comment라는 기능을 사용하면 위와 같이 주석처리를 합니다.  
 <기존 코드 사진>  
-`코드1`  
-`//코드2`  
-`코드3`  
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/bug%20basic.png?raw=true)  
 그런데 위와 같은 코드에서 Sexy Comment를 사용하면 다음과 같은 현상이 발생합니다.  
 <Bug 사진>  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/prebugfix.png?raw=true)  

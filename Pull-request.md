@@ -5,6 +5,8 @@
 ***
 ## Bug Fix
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/issue.png?raw=true)    
+이 활동은 원 프로젝트에서 Issue에 올라온 버그를 고치기 위해 시작되었습니다.  
+이 버그에 대한 내용은 다음과 같습니다.  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cs.png?raw=true)  
 C에서 Sexy comment라는 기능을 사용하면 위와 같이 주석처리를 합니다.  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/bug%20basic.png?raw=true)  

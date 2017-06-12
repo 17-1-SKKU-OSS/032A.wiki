@@ -6,27 +6,18 @@
 ## Bug Fix
 여기에 기존 issue 사진 추가하면 좋을것 같습니다.
 
-<Sexy comment 예시>   
+
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cs.png?raw=true)  
 C에서 Sexy comment라는 기능을 사용하면 위와 같이 주석처리를 합니다.  
-<기존 코드 사진>  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/bug%20basic.png?raw=true)  
 그런데 위와 같은 코드에서 Sexy Comment를 사용하면 다음과 같은 현상이 발생합니다.  
-<Bug 사진>  
 ![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/prebugfix.png?raw=true)  
 3번째 줄에서 *와 //이 충돌을 일으켜서 주석이 의도한 곳과 다른곳에서 닫히고 의도한 부분의 코드가 변형되는 현상이 발생합니다.  
 이것을 해결하기 위해 다음과 같이 기존에 //으로 시작하는 줄이 있는 곳에 Sexy Comment 기능을 사용하는 경우 한칸을 띄었습니다.  
-<Bug fix>  
-`/*`  
-`*코드1`  
-`* //코드2`  
-`*코드3`  
-`*/ `   
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/bugfix.png?raw=true)
 
-해당 내용을 현재 Pull request 중에 있으며 아직 이에 대한 응답이 없습니다. 
-
+해당 내용 또한 현재 Pull request 중에 있으며 아직 이에 대한 응답이 없습니다.
 ***
-
 ## Upward Commenting
 일반적으로 NERD_Commenter를 이용하여 Commenting을 하게 되면 현재 커서에서 아랫 방향으로 줄 수를 계산하여 하게 됩니다.  
 그렇다면 현재 커서 위치에서 위로 Commenting을 할 수 있는 기능을 추가하는 것이 어떤가라는 의견에 따라 해당 기능을 추가하게 되었습니다.  

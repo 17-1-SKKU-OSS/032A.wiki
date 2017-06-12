@@ -18,16 +18,12 @@ vim script에서 내용의 일부분을 주석처리하는 도구입니다.
 
 ***
 ## 사용방법(In C/C++)
-`int a = 0;`  
-`int b = 1;`  
-`int c = 2;`  
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/basic.png?raw=true)
 기본 명령어인 [count]<leader>cc를 적용 시(count=2,커서 위치 첫 줄) 다음과 같이 변한다.  
-`/*int a = 0;*/`  
-`/*int b = 1;*/`  
-`int c = 2;`  
-이와 다른 여러가지 주석 처리 명령어들이 있지만 큰 틀은 위와 같다.
+![](https://github.com/17-1-SKKU-OSS/032A/blob/master/OSSS%20nerd/cc.png?raw=true)
+
 ***
-## 프로젝트 선정 사유
+## 선정 사유  
 * Code 길이가 짧은 프로젝트. - 복잡도가 작아 코드파악에 어려움이 없도록
 * 활발한 Issue. - 활동방향이 Issue에 대한 수정이기 때문.
 
